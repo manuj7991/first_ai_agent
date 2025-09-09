@@ -50,16 +50,43 @@ def main():
     #result = write_file("calculator", "/tmp/temp.txt", "this should not be allowed")
     #print(" " + result.replace("\n", "\n "))
 
-    result = run_python_file("calculator", "main.py")
+    #result = run_python_file("calculator", "main.py")
+    #print(" " + result.replace("\n", "\n "))
+    #result = run_python_file("calculator", "main.py", ["3 + 5"])
+    #print(" " + result.replace("\n", "\n "))
+    #result = run_python_file("calculator", "tests.py")
+    #print(" " + result.replace("\n", "\n "))
+    #result = run_python_file("calculator", "../main.py")
+    #print(" " + result.replace("\n", "\n "))
+    #result = run_python_file("calculator", "nonexistent.py")
+    #print(" " + result.replace("\n", "\n "))
+
+    #print(" " + result.replace("\n", "\n "))
+    #result = get_files_info({'directory': '.'})
+    #print(" " + result.replace("\n", "\n "))
+
+    #print(" " + result.replace("\n", "\n "))
+    #result = get_files_info({'directory': 'pkg'})
+    #print(" " + result.replace("\n", "\n "))
+
     print(" " + result.replace("\n", "\n "))
-    result = run_python_file("calculator", "main.py", ["3 + 5"])
+    result = get_file_content({'file_path': 'main.py'})
     print(" " + result.replace("\n", "\n "))
-    result = run_python_file("calculator", "tests.py")
+
     print(" " + result.replace("\n", "\n "))
-    result = run_python_file("calculator", "../main.py")
+    result = write_file({'file_path': 'main.txt', 'content': 'hello'})
     print(" " + result.replace("\n", "\n "))
-    result = run_python_file("calculator", "nonexistent.py")
+
     print(" " + result.replace("\n", "\n "))
+    result = run_python_file({'file_path': 'main.py'})
+    print(" " + result.replace("\n", "\n "))
+
+    print(" " + result.replace("\n", "\n "))
+    result = get_files_info({'directory': 'pkg'})
+    print(" " + result.replace("\n", "\n "))
+
+
+
 
     
 if __name__ == "__main__":
